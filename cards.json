@@ -1,5 +1,7 @@
 {
   "cards": [
+    {"file": "c14_p03_s10.webp", "chapter": 3, "sutra": "10", "title": "तारीफ़ और निंदा"},
+    {"file": "c13_p11_s05.webp", "chapter": 11, "sutra": "5", "title": "कल की चिंता"},
     {"file": "c12_p02_s04.webp", "chapter": 2, "sutra": "4", "title": "लहर और समंदर"},
     {"file": "c11_p01_s14.webp", "chapter": 1, "sutra": "14", "title": "स्वयं की पहचान"},
     {"file": "c10_p01_s06.webp", "chapter": 1, "sutra": "6", "title": "बदलती सोच"},
