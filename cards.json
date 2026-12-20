@@ -1,5 +1,8 @@
 {
   "cards": [
+    {"file": "c17_p18_s100.webp", "chapter": 18, "sutra": "100", "title": "सन्नाटा और शांति"},
+    {"file": "c16_p09_s04.webp", "chapter": 9, "sutra": "4", "title": "बचपन और आज का सुकून"},
+    {"file": "c15_p09_s05.webp", "chapter": 9, "sutra": "5", "title": "मतभेद और मन की शांति"},
     {"file": "c14_p03_s10.webp", "chapter": 3, "sutra": "10", "title": "तारीफ़ और निंदा"},
     {"file": "c13_p11_s05.webp", "chapter": 11, "sutra": "5", "title": "कल की चिंता"},
     {"file": "c12_p02_s04.webp", "chapter": 2, "sutra": "4", "title": "लहर और समंदर"},
