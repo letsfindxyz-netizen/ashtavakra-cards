@@ -1,0 +1,11 @@
+{
+  "cards": [
+    {"file": "c07_p01_s08.webp", "chapter": 1, "sutra": "8",  "title": "कर्तापन का बोझ"},
+    {"file": "c06_p01_s02.webp", "chapter": 1, "sutra": "2",  "title": "संतोष"},
+    {"file": "c05_p01_s11.webp", "chapter": 1, "sutra": "11", "title": "मन का बंधन"},
+    {"file": "c04_p01_s15.webp", "chapter": 1, "sutra": "15", "title": "मन शांत करने की ज़िद"},
+    {"file": "c03_p01_s13.webp", "chapter": 1, "sutra": "13", "title": "आत्मा का अटल स्वरूप"},
+    {"file": "c02_p01_s07.webp", "chapter": 1, "sutra": "7",  "title": "साक्षी भाव"},
+    {"file": "c01_p01_s02.webp", "chapter": 1, "sutra": "2",  "title": "क्षमा"}
+  ]
+}
