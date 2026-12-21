@@ -1,5 +1,9 @@
 {
   "cards": [
+    {"file": "c31_p04_s01.webp", "chapter": 4, "sutra": "1", "title": "बेचैनी का दुःख"},
+    {"file": "c30_p18_s05.webp", "chapter": 18, "sutra": "5", "title": "आत्मा की पहचान"},
+    {"file": "c29_p10_s02.webp", "chapter": 10, "sutra": "2", "title": "संसार में मेहमान"},
+    {"file": "c28_p18_s73.webp", "chapter": 18, "sutra": "73", "title": "बुद्धि की सीमा"},
     {"file": "c27_p02_s13.webp", "chapter": 2, "sutra": "13", "title": "अकर्ता आत्मा"},
     {"file": "c26_p16_s05.webp", "chapter": 16, "sutra": "5", "title": "मन का हिसाब"},
     {"file": "c25_p04_s06.webp", "chapter": 4, "sutra": "6", "title": "सत्य और सत्कर्म"},
