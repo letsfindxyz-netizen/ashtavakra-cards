@@ -1,5 +1,10 @@
 {
   "cards": [
+    {"file": "c27_p02_s13.webp", "chapter": 2, "sutra": "13", "title": "अकर्ता आत्मा"},
+    {"file": "c26_p16_s05.webp", "chapter": 16, "sutra": "5", "title": "मन का हिसाब"},
+    {"file": "c25_p04_s06.webp", "chapter": 4, "sutra": "6", "title": "सत्य और सत्कर्म"},
+    {"file": "c24_p13_s01.webp", "chapter": 13, "sutra": "1", "title": "आसक्ति का बंधन"},
+    {"file": "c23_p03_s07.webp", "chapter": 3, "sutra": "7", "title": "इच्छाएँ और उम्र"},
     {"file": "c22_p16_s01.webp", "chapter": 16, "sutra": "1", "title": "ज्ञान को जीवन में उतारना"},
     {"file": "c21_p18_s52.webp", "chapter": 18, "sutra": "52", "title": "सहजता और दिखावा"},
     {"file": "c20_p18_s21.webp", "chapter": 18, "sutra": "21", "title": "पत्ता और जीवन का प्रवाह"},
