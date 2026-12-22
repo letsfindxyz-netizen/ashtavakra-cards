@@ -1,12 +1,17 @@
 {
   "cards": [
+    {"file": "c58_p16_s09.webp", "chapter": 16, "sutra": "9", "title": "मोह"},
+    {"file": "c57_p20_s06.webp", "chapter": 20, "sutra": "6", "title": "ज्ञान का अहंकार"},
     {"file": "c56_p01_s05.webp", "chapter": 1, "sutra": "5", "title": "जाति"},
+    {"file": "c55_p01_s02.webp", "chapter": 1, "sutra": "2", "title": "दया"},
     {"file": "c54_p18_s40.webp", "chapter": 18, "sutra": "40", "title": "आत्मज्ञान"},
     {"file": "c53_p09_s01.webp", "chapter": 9, "sutra": "1", "title": "उलझन"},
     {"file": "c52_p18_s88.webp", "chapter": 18, "sutra": "88", "title": "समदृष्टि"},
+    {"file": "c51_p17_s17.webp", "chapter": 17, "sutra": "17", "title": "अनासक्ति और द्वेष"},
     {"file": "c47_p05_s02.webp", "chapter": 5, "sutra": "2", "title": "मिलना बिछड़ना"},
     {"file": "c46_p04_s02.webp", "chapter": 4, "sutra": "2", "title": "अभिमान"},
     {"file": "c43_p16_s11.webp", "chapter": 16, "sutra": "11", "title": "बीती बातें"},
+    {"file": "c42_p15_s05.webp", "chapter": 15, "sutra": "5", "title": "निर्विकार आत्मा"},
     {"file": "c41_p18_s64.webp", "chapter": 18, "sutra": "64", "title": "निष्काम कर्म"},
     {"file": "c40_p03_s02.webp", "chapter": 3, "sutra": "2", "title": "भ्रम और लोभ"},
     {"file": "c39_p18_s03.webp", "chapter": 18, "sutra": "3", "title": "शांति"},
