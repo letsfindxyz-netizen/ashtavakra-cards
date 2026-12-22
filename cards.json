@@ -1,5 +1,17 @@
 {
   "cards": [
+    {"file": "c56_p01_s05.webp", "chapter": 1, "sutra": "5", "title": "जाति"},
+    {"file": "c54_p18_s40.webp", "chapter": 18, "sutra": "40", "title": "आत्मज्ञान"},
+    {"file": "c53_p09_s01.webp", "chapter": 9, "sutra": "1", "title": "उलझन"},
+    {"file": "c52_p18_s88.webp", "chapter": 18, "sutra": "88", "title": "समदृष्टि"},
+    {"file": "c47_p05_s02.webp", "chapter": 5, "sutra": "2", "title": "मिलना बिछड़ना"},
+    {"file": "c46_p04_s02.webp", "chapter": 4, "sutra": "2", "title": "अभिमान"},
+    {"file": "c43_p16_s11.webp", "chapter": 16, "sutra": "11", "title": "बीती बातें"},
+    {"file": "c41_p18_s64.webp", "chapter": 18, "sutra": "64", "title": "निष्काम कर्म"},
+    {"file": "c40_p03_s02.webp", "chapter": 3, "sutra": "2", "title": "भ्रम और लोभ"},
+    {"file": "c39_p18_s03.webp", "chapter": 18, "sutra": "3", "title": "शांति"},
+    {"file": "c38_p08_s01.webp", "chapter": 8, "sutra": "1", "title": "चाह"},
+    {"file": "c37_p13_s03.webp", "chapter": 13, "sutra": "3", "title": "अहंकार"},
     {"file": "c36_p02_s11.webp", "chapter": 2, "sutra": "11", "title": "पर्दा"},
     {"file": "c35_p01_s11.webp", "chapter": 1, "sutra": "11", "title": "ताला मन ने लगाया"},
     {"file": "c33_p17_s04.webp", "chapter": 17, "sutra": "4", "title": "सच्ची अमीरी"},
